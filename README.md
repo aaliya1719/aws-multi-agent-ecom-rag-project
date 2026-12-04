@@ -10,4 +10,4 @@ Complete the TODOs in `starter/src/agent_orchestrator.py`. Implement Tasks 2–6
 
 ## License
 
-[License](../LICENSE.md)
+[License](LICENSE.md)
